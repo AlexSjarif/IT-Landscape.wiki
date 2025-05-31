@@ -10,3 +10,7 @@ Docker werdt dan als alternatief gemaakt en bestaat al sinds 2013.
 
 # Installatie Docker
 https://www.docker.com/products/docker-desktop/
+> ;llllmk
+k``
+`jkbjk`
+<pre> ```bash docker run -dp 80:80 docker/getting-started ``` </pre>

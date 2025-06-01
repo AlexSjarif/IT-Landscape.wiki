@@ -188,10 +188,3 @@ Dit commando start dan alle bestanden op.
 `docker compose down` dit stopt de containers EN verwijderd de containers.
 
 
-```bash
-docker run -dp 80:80 docker/getting-started
-https://www.docker.com/products/docker-desktop/
-> ;llllmk
-k``
-`jkbjk`
-<pre> ```bash docker run -dp 80:80 docker/getting-started ``` </pre>

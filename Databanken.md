@@ -14,7 +14,7 @@ MongoDB kan worden gebruikt voor: moderne webapplicaties, grote data-applicaties
 * **Hoge beschikbaarheid**: Door middel van functies zoals indexering is het opvragen van documenten makkelijker.
 
 # Installatie & Opstarten MongoDB
-Wij gaan een voorbeeld geven dat je kan volgen zodat alles inorde is met jouw MongoDB.
+Wij zullen stap voor stap over het installatie en opstart proces gaan voor MongoDB. Vervolgens gaan we dan die connecteren met visual studio code met behulp van een extensie.
 ### Stap1
 ***
 

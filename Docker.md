@@ -66,10 +66,126 @@ docker run -dp 80:80 docker/getting-started
 <img width="959" alt="start" src="https://github.com/user-attachments/assets/06394e3d-0efd-4db4-a40f-e9930286c15f" />
 
 # Basiscommando’s 
-1. 
+1. `docker run [Image]`. Dit wordt gebruikt voor een container op te starten. (we starten hieronder de site op van stap 4)
 
 
 
+![coman1](https://github.com/user-attachments/assets/b434746e-5ddf-417d-868a-0b0a72a80b16)
+
+
+2. `docker stop [Container ID]`. Dit stopt het draaien van de container met overeenkomstige ID.
+
+
+
+![coman2](https://github.com/user-attachments/assets/74f4ec4f-eb62-4e4a-8014-dff385c03043)
+
+
+
+3. `docker start [Container ID]`. Dit start de gestopte container terug op met overeenkomstige ID.
+
+
+![coman3](https://github.com/user-attachments/assets/f0fc807a-7b89-438a-bf02-078d7a803bd6)
+
+
+4. `docker ps`. Geeft alle actieve containers weer.
+
+
+![coman4](https://github.com/user-attachments/assets/922881e5-813a-4374-8ec0-64755626b442)
+
+
+
+5. `docker images`. Toont alle gedownloade images.
+
+
+![coman5](https://github.com/user-attachments/assets/282991d4-9f98-4273-84da-acb77ba6a163)
+
+
+6. `docker version`. Geeft een overzicht van informatie over jouw huidige versie van docker dat je hebt geïnstalleerd.
+
+
+![coman6](https://github.com/user-attachments/assets/ec9fc25d-09a4-4c34-bba5-6abe483b08fb)
+
+
+
+7. `docker --help`. Dit geeft een overzicht met wat je eventueel kan uitvoeren met een commando. <br>
+ (je kan '--help' bij andere commando's ook toevoegen zoals bijvoorbeeld `docker run --help`)
+
+
+![coman7](https://github.com/user-attachments/assets/bf972df3-5ec7-4ab8-9d40-2d3075141cb4)
+
+
+
+# Wat is een Dockerfile?
+een Dockerfile is een tekstbestand waarin je stap voor stap uitgelegd hoe een Docker-image moet worden gemaakt. Dit bevat dan bestanden die gekopieerd moeten worden, hoe de applicatie gestart moet worden, en de image maken die nodig is om de applicatie uit te voeren in een container. <br>
+(Voorbeeld van een Dockerfile)
+
+
+![file1](https://github.com/user-attachments/assets/729cebce-ad0f-414c-adac-8795475e8faa)
+
+
+
+### Wat er gebeurt
+
+* `FROM python:3.11` <br>
+Dit gaat tegen Docker zeggen dat die de gegeven versie van Python gaat installeren.
+
+* `WORKDIR \app` <br>
+"WORKDIR" komt van working directory en met dit commando gaan we dan de map instellen waarop we gaan werken. <br>
+In dit geval wordt er een dan een map "app" gemaakt binnen onze container.
+
+* `COPY test123.txt .` <br>
+Dit commando kopieert dan het tekstbestand vanuit jouw computer naar de map "app". In dit tekstbestand kan er bijvoorbeeld een lijst staan met Python-packages die onze app nodig gaat hebben.
+
+* `RUN pip install -r test123.txt` <br>
+Dit commando gaat dan alle Python-packages installereen die in het tekstbestand stonden.
+
+* `COPY . .` <br>
+Dit commando kopieert dan de rest van de bestanden die in de map staan op jouw computer. (bv. app.py, style.css, index.html, etc..)
+
+* `EXPOSE 5000` <br>
+Dit commando geeft aan dat de app binnen de container op de gegeven poor draait (in dit geval 5000).
+
+* `CMD ["python", "app.py"]` <br>
+Dit commando zorgt ervoor dat bij het opstarten van deze image het programma "app.py" wordt opgestart.
+
+# Wat is Docker Compose?
+Docker Compose is een tool van Docker waarmee je meerdere containers tegelijkertijd kunt definiëren en beheren. Dit gebeurt met behulp van een YAML-configuratiebestand (docker-compose.yml). Hierin kan je verschillende services, netwerkinstellingen en/of andere configuratie opties instellen. <br>
+
+
+Omdat we meerdere containers tegelijk runnen gaan we niet elke keer `docker run` gebruiken, maar `docker compose up`. <br>
+Dit commando start dan alle bestanden op.
+
+### Een voorbeeld van een Docker Compose bestand
+
+
+![comp1](https://github.com/user-attachments/assets/bb914973-a406-4c5b-bb61-998d98e2a7af)
+
+
+`version: "3.9"` is de versie van de Docker Compose
+
+`services:` bevat de container(s) die we opstarten. (in het voorbeeld is dat dus alleen web)
+
+`web:` is de naam van onze container.
+
+`build: .` dit bouwt een Docker image vanuit een Dockerfile uit de huidige map.
+
+`ports:` koppelt de poort van je computer aan de poort van de container. (in dit gaval is dat dus poort 5000 aan poort 5000)
+
+`volumes:` hier "mappen" we onze directory met de map in de container. (in het voorbeeld is dat dus "/app")
+
+`environment:` hier laat je de omgevingsvariabele op zodat Flask weet dat dit een "development" variabele is.
+
+### Basis Docker Compose commando's
+
+`docker compose up` dit commando start alle containers op.
+
+`docker compose ps` toont de status van de containers.
+
+`docker compose stop` dit commando stopt de containers.
+
+`docker compose start` dit commando start dan de gestopte containers terug op.
+
+`docker compose down` dit stopt de containers EN verwijderd de containers.
 
 
 ```bash

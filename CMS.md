@@ -107,13 +107,14 @@ Op basis van de gegevens die je in stap4 hebt ingevult kan je nu inloggen en zou
 * Vervolgens kan je zelf tekst paragrafen, afbeeldingen, kopteksten, etc.. toevoegen door op de agenda te navigeren.
 
 
-![cv5](https://github.com/user-attachments/assets/d5361851-2566-432c-abd5-47fb6681f4b0)
+<img src="https://github.com/user-attachments/assets/d5361851-2566-432c-abd5-47fb6681f4b0" width="400">
 
 
-![cv1](https://github.com/user-attachments/assets/791fef97-5af9-42fc-be25-e985aeb5fbcb)
+<img src="https://github.com/user-attachments/assets/791fef97-5af9-42fc-be25-e985aeb5fbcb" width="400">
 
 
 * Hieronder zie je dan een voorbeeld eindresultaat.
+
 
 ![cv2](https://github.com/user-attachments/assets/f0b99e86-47f6-4fdd-add3-990797d7c531)
 

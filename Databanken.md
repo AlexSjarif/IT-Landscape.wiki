@@ -1,0 +1,1 @@
+Er zijn verschillende soorten databanken.

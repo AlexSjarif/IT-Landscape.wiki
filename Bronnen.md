@@ -24,4 +24,11 @@ https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/ <br>
 
 # CI/CD
 
+### Dit zijn de pagina's die ik aan het gebruiken was. Ik ben dus niet zeker of ik al deze bronnen ging gebruiken of niet aangezien ik niet klaar ben geraakt met dit deel.
+
+https://ultra.edu.kuleuven.cloud/ultra/courses/_82194_1/outline/file/_8130997_1 <br>
+https://docs.docker.com/get-started/workshop/02_our_app/ <br>
+https://www.youtube.com/watch?v=YLtlz88zrLg <br>
+[docs.github.com (verkorte link)](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages) <br>
+https://www.youtube.com/watch?v=a5qkPEod9ng <br>
 

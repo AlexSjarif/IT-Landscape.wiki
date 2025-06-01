@@ -24,7 +24,7 @@ https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/ <br>
 
 # CI/CD
 
-### Dit zijn de pagina's die ik aan het gebruiken was. Ik ben dus niet zeker of ik al deze bronnen ging gebruiken of niet aangezien ik niet klaar ben geraakt met dit deel.
+_**Dit zijn de pagina's die ik aan het gebruiken was. Ik ben dus niet zeker of ik al deze bronnen ging gebruiken of niet aangezien ik niet klaar ben geraakt met dit deel.**_
 
 https://ultra.edu.kuleuven.cloud/ultra/courses/_82194_1/outline/file/_8130997_1 <br>
 https://docs.docker.com/get-started/workshop/02_our_app/ <br>
